@@ -1,0 +1,14 @@
+{
+  "name": "nepali-number-words",
+  "version": "0.1.0",
+  "description": "Convert numbers to Nepali words (lakh/crore system), Devanagari digits, and NPR lakh-style formatting. Zero dependencies.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": { ".": "./src/index.js" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["nepali", "nepal", "number-to-words", "devanagari", "npr", "lakh", "crore"],
+  "license": "MIT",
+  "author": "Suman Yadav (Suman Yadav Dev)",
+  "homepage": "https://sumankumaryadav.com.np",
+  "engines": { "node": ">=18" }
+}
